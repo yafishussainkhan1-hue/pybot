@@ -1,5 +1,10 @@
-#🤖 Pybot – Python Chatbot & Calculator
-Pybot is a simple interactive chatbot developed using Python and Object-Oriented Programming (OOP). It can respond to basic conversations and perform mathematical calculations through its built-in calculator.
+# 🤖 PYBOT
+### Python Chatbot & Calculator
+
+A smart, interactive Python chatbot built using Object-Oriented Programming (OOP), featuring conversational responses and a built-in multi-functional calculator.
+
+---
+
 
 This project demonstrates the practical implementation of Python classes, objects, constructors, methods, loops, conditional statements, and user input.
 
